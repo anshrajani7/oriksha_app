@@ -79,3 +79,7 @@ dependencies {
     implementation 'com.google.firebase:firebase-messaging:23.0.0'
 // Replace with the latest version
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
